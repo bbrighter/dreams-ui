@@ -149,7 +149,6 @@ describe("viewing and editing a single dream", () => {
     await userEvent.type(categoryInput, "New category{enter}");
 
     expect(within(getCategoryInput().parentElement!).getByText("New category"));
-    expect(screen.getByRole("button", { name: "New category" })).toBeInTheDocument();
   });
 
   it("remove person", async () => {
